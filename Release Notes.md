@@ -1,4 +1,5 @@
-What's New in Version 11.0.0:
+What's New in Version 11.1.0:
+• Every 2xx HTTP status is now regarded as a successful response, rather than only 200 through 202
 • Miscellaneous improvements to performance and stability
 
 Built on: Xcode 26.1.1

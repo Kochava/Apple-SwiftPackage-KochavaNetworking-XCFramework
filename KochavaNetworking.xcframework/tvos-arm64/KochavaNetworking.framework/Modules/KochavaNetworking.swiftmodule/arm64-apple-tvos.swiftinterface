@@ -2806,6 +2806,10 @@ final public class Adapter : KochavaNetworking.ConfigurableWith, Swift.CustomStr
   final public func invalidate()
   #if compiler(>=5.3) && $NonescapableTypes
   @discardableResult
+  final public func value(context: KochavaNetworking.Context?, waitBool: Swift.Bool) async -> KochavaNetworking.Value?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @discardableResult
   final public func value(context: KochavaNetworking.Context?, waitBool: Swift.Bool, closure_didComplete: KochavaNetworking.Adapter.Closure_Value_DidComplete? = nil) -> KochavaNetworking.Value?
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
@@ -3782,6 +3786,9 @@ extension KochavaNetworking.Networking {
     #endif
     #if compiler(>=5.3) && $NonescapableTypes
     final public func denyIdentityLinkNameArray_containsString(_ string: Swift.String?) -> Swift.Bool
+    #endif
+    #if compiler(>=5.3) && $NonescapableTypes
+    final public func datapointKeyRedactedBoolDictionary_containsString(_ string: Swift.String?) -> Swift.Bool
     #endif
     @objc deinit
   }

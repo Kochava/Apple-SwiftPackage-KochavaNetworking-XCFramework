@@ -14,39 +14,39 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Lkn8MxPJoKY1oofT6cZkoz+Nj48=
+		5JnHSxl+8xuNRzSDwo8plW/7nc8=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		2ly4VUGQS4L09YxBcFSARJZ7Jh4=
+		Nk3ZjMzSoFdjxbhJqFm2aySX1Xc=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		k3PyUqaLMxO8Mmc4Z/Dhf7kIMyc=
+		4m7ieDOrYoHpTvnJHmP9gGNvW0Q=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		mpHyOHbmXgOfOkIK/RBplwBi6iA=
+		+XDyofsirDONdzWkXuBQKYJRfr8=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		k3PyUqaLMxO8Mmc4Z/Dhf7kIMyc=
+		4m7ieDOrYoHpTvnJHmP9gGNvW0Q=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		2ly4VUGQS4L09YxBcFSARJZ7Jh4=
+		Nk3ZjMzSoFdjxbhJqFm2aySX1Xc=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		eo0OMrOe3tjOJw1SWtN2RjFjFv4=
+		/TcWmL0GOjbn+aA0ofJ9FyN0oyA=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		76N0JFk5rfq7J9xz3fTw212i52I=
+		jUUT4uwQIipIAdZvP2EUuOzMxgY=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		eo0OMrOe3tjOJw1SWtN2RjFjFv4=
+		/TcWmL0GOjbn+aA0ofJ9FyN0oyA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -77,56 +77,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vGvt9x7xz+3JfHR7ockOniFhNunbrTwpA1plFCePxoU=
+			nfxXRiskuY7XELovtAJV9z13QnCsdkJpNuqXfQd2SBc=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7j4otHhhU2W8UWQRl/I9ipmXbajWu+H/O6dY+HZO8UI=
+			yIkPQPb1yEn4mRII/RFrVR+F5aKl7Apc29N6ru9i8Fw=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PA6ud5EVaBSMcyQ6P1Z6V76uJ9kVNs6Dzmdn5H1lzLA=
+			wIs7qKYpZAWfeMX2wavT3wwJbhITU41AyDWgGbcPeck=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7j4otHhhU2W8UWQRl/I9ipmXbajWu+H/O6dY+HZO8UI=
+			yIkPQPb1yEn4mRII/RFrVR+F5aKl7Apc29N6ru9i8Fw=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vGvt9x7xz+3JfHR7ockOniFhNunbrTwpA1plFCePxoU=
+			nfxXRiskuY7XELovtAJV9z13QnCsdkJpNuqXfQd2SBc=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PMriwEDwjo9tBx/uFnk2UfFiC8cMRp0hnQ50WFOE5d4=
+			MubjyoauhCHUBfy/hGeB/UyLD2h12uBwSpGDucmB1/E=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+iowJP/wNeHehFCPPYEVLIchwBJZ8Zp+bKAz8YoRlEU=
+			hoAWyiGk9HjIF1rBNlexoEkUf17LQG9arA0zwVBhOwA=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PMriwEDwjo9tBx/uFnk2UfFiC8cMRp0hnQ50WFOE5d4=
+			MubjyoauhCHUBfy/hGeB/UyLD2h12uBwSpGDucmB1/E=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

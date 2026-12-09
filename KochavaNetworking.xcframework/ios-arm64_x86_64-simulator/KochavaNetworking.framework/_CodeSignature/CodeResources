@@ -14,39 +14,39 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Ir3q3B0GKJqqynszBHFjTtI/CGU=
+		J8jMdmwB/gK5d3G/zOuDt0hZ2zI=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		so/O5Eif3+9cjgHfob1byBlmFSg=
+		pRsyd6bTJ8vLCeSHa4bpiLjrbdw=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ilETUJVQ8efzSFpHzseplZQvc2E=
+		QsKW5kfq6ISKHtYKq8vpzMaH6hc=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		SLdBvVm92wJlYhThHXRcx0JPynA=
+		mU7xR/Z4R5Lj+k0QlbwqbOFDXGM=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ilETUJVQ8efzSFpHzseplZQvc2E=
+		QsKW5kfq6ISKHtYKq8vpzMaH6hc=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		so/O5Eif3+9cjgHfob1byBlmFSg=
+		pRsyd6bTJ8vLCeSHa4bpiLjrbdw=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Bk8Q45FYOYioAvg1txltAEYh3B8=
+		eXdY+/vSxVRkmOm842AOyQIP73Q=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		gNIv5Lme59PQtX/QJk6/hxcPjw8=
+		FaVv/j6Wx+OiVPRwDhl/BvjSi7E=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Bk8Q45FYOYioAvg1txltAEYh3B8=
+		eXdY+/vSxVRkmOm842AOyQIP73Q=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -77,56 +77,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5fKaQMeEyeBlfLyykMZW1pnJJ3Busuyb0c3GgMJQI8U=
+			I5ocACbI8t7/FAKX8GKIez3sKiHr0zURoa7pqure4a8=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RLfWnkRIFPV/1Y66P5qv96D/DlhW+c3whAIn+E30qHU=
+			0WtEY8Y7IGnwnEZdU3IwG0/hM8Bn1wOM4DT7TrEkmj4=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cUW7+VY2Y98OuzkG87Cfcejcq27lTt1ogqUdzzqgCds=
+			6eju04p3jpvUreofTLA7v3/WnmOz1JQ4DHUnxIdLgv0=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RLfWnkRIFPV/1Y66P5qv96D/DlhW+c3whAIn+E30qHU=
+			0WtEY8Y7IGnwnEZdU3IwG0/hM8Bn1wOM4DT7TrEkmj4=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5fKaQMeEyeBlfLyykMZW1pnJJ3Busuyb0c3GgMJQI8U=
+			I5ocACbI8t7/FAKX8GKIez3sKiHr0zURoa7pqure4a8=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2OPHFqkcqBxEejcteUGbbwN6j3tBLuVW9zVxLaYSz/8=
+			zswzT/mzMh2C+CWdA9XLdIx45xacQ5A2cMkge5pPyeI=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qqLqIf72CnWHBIg3ciFKGUjqTIFf9vCFYt7JJhoy7cY=
+			OWrwdyTT4ryMhifqHZ4UWbAY3AAlHfmt5Gvx0wbNNSg=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2OPHFqkcqBxEejcteUGbbwN6j3tBLuVW9zVxLaYSz/8=
+			zswzT/mzMh2C+CWdA9XLdIx45xacQ5A2cMkge5pPyeI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

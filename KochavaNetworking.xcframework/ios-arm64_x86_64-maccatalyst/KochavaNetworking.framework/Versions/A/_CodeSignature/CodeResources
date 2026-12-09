@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		sM0LqwgXDOahOMAlKk1kKexJt7I=
+		rjUfqkQl8k6olWnOTvJNIagZ8pM=
 		</data>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -33,56 +33,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9wbqs7xSYhiUSHwTcx1l/aEtFVQBnPiOR+VTxeEKWXo=
+			Y5fGCB+Gk1RdEW7/9Yfcd6oAVbtBzDUShs+um+PiNgg=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NI5W9BBO3O5yG3IY+hHnutnXUtgciHbACzm88ul11Hk=
+			ddpn3bNCIf1rUtuwEvEHO1vy4dsyW7Mh2UcsQMcKp7A=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ao7GSKjz0JQ8EhbclMKQpJQisF4LagANb+WPE4u+4x8=
+			wlhG7ZRvI0jXy+W2fznTKyq/r9fl6Eb7bcCT7DmoMWw=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NI5W9BBO3O5yG3IY+hHnutnXUtgciHbACzm88ul11Hk=
+			ddpn3bNCIf1rUtuwEvEHO1vy4dsyW7Mh2UcsQMcKp7A=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9wbqs7xSYhiUSHwTcx1l/aEtFVQBnPiOR+VTxeEKWXo=
+			Y5fGCB+Gk1RdEW7/9Yfcd6oAVbtBzDUShs+um+PiNgg=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QkV/Ou3XAc29PEXaPQxBxibG/59+7tuprf6/2t4ERps=
+			GAMBruo/dPrfg4MSxquO4HoNvz2qvvxfYVlpC8Lqhss=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8zuUNCkBBBEsccsalRBxeWFzkDmjkj5VRCTRij4LCTw=
+			n8tnr1RrQQmX1vH2/EKsMfTiHnu7OaKfsEqrM3MWZJY=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QkV/Ou3XAc29PEXaPQxBxibG/59+7tuprf6/2t4ERps=
+			GAMBruo/dPrfg4MSxquO4HoNvz2qvvxfYVlpC8Lqhss=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -96,7 +96,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rtrff6SZp1PCTXmA4BthQOkGY+j/teukyU5ORgPmnyA=
+			w0XfH+iXN5Ls622UbLC5plBn+mM/484Fg3vCAss0YXw=
 			</data>
 		</dict>
 		<key>Resources/PrivacyInfo.xcprivacy</key>

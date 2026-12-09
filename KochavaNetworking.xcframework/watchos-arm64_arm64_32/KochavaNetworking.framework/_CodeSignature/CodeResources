@@ -14,39 +14,39 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		oPrdTdfFRz+cz9/kHIEDRBPIvAY=
+		LquTg8irqQPeG6FnRM6UdUAKXD0=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		uZKYijKBitxFLxhd+jnQg8Kp7Pc=
+		+Y8kqi+1WHpE5g3v3ePkrNxE4t0=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<data>
-		Z02DnCJfg5KWJsveWZRPMyaobzY=
+		5rMHqNBLM5clO3MwRtaCQxUI6Ts=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos.swiftdoc</key>
 		<data>
-		R6XKDxPOEng9ZPmu1c98IbkU/Mo=
+		BrhOjd1ZggE4ZCc1ONHzzqLwVhs=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos.swiftinterface</key>
 		<data>
-		Z02DnCJfg5KWJsveWZRPMyaobzY=
+		5rMHqNBLM5clO3MwRtaCQxUI6Ts=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		uZKYijKBitxFLxhd+jnQg8Kp7Pc=
+		+Y8kqi+1WHpE5g3v3ePkrNxE4t0=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<data>
-		pJOb38Qol/4JH1korNpRNBqZksI=
+		GhpWMzXJZmxSjUWSLnND2eHA5lc=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.swiftdoc</key>
 		<data>
-		6Qsqu73PX+hAn0sRBm9RGY+sKDc=
+		/2yjzsJHtOCQBo0MtCkGSxf9XG4=
 		</data>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.swiftinterface</key>
 		<data>
-		pJOb38Qol/4JH1korNpRNBqZksI=
+		GhpWMzXJZmxSjUWSLnND2eHA5lc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,88 +85,88 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			uZKYijKBitxFLxhd+jnQg8Kp7Pc=
+			+Y8kqi+1WHpE5g3v3ePkrNxE4t0=
 			</data>
 			<key>hash2</key>
 			<data>
-			OupV8gTPWVLIWsANWr0KMVFwJ8w1sCMXyZaa6fQcbuM=
+			w9C2rWglynudawt7LIqFS6Fkutmltytkb4aIXXOZue4=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Z02DnCJfg5KWJsveWZRPMyaobzY=
+			5rMHqNBLM5clO3MwRtaCQxUI6Ts=
 			</data>
 			<key>hash2</key>
 			<data>
-			nHmMl1eC91mFROpqk7hKNpLQvWOFibMlmMYXrfn6umA=
+			mJQ0UQbYI6Q4dpvdwhslNIl2wygdgmSPEYJ9mxtvAtE=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			R6XKDxPOEng9ZPmu1c98IbkU/Mo=
+			BrhOjd1ZggE4ZCc1ONHzzqLwVhs=
 			</data>
 			<key>hash2</key>
 			<data>
-			9bX8kdFcxJuryjpX9c+LiEmRfo1qrZt6IMJ/aFNy8v8=
+			lAoT8GeYgVvoaJvdrn1QTcAQgFw4+pC2EH7SiH03EMk=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64-apple-watchos.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Z02DnCJfg5KWJsveWZRPMyaobzY=
+			5rMHqNBLM5clO3MwRtaCQxUI6Ts=
 			</data>
 			<key>hash2</key>
 			<data>
-			nHmMl1eC91mFROpqk7hKNpLQvWOFibMlmMYXrfn6umA=
+			mJQ0UQbYI6Q4dpvdwhslNIl2wygdgmSPEYJ9mxtvAtE=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			uZKYijKBitxFLxhd+jnQg8Kp7Pc=
+			+Y8kqi+1WHpE5g3v3ePkrNxE4t0=
 			</data>
 			<key>hash2</key>
 			<data>
-			OupV8gTPWVLIWsANWr0KMVFwJ8w1sCMXyZaa6fQcbuM=
+			w9C2rWglynudawt7LIqFS6Fkutmltytkb4aIXXOZue4=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			pJOb38Qol/4JH1korNpRNBqZksI=
+			GhpWMzXJZmxSjUWSLnND2eHA5lc=
 			</data>
 			<key>hash2</key>
 			<data>
-			GkwKKrJ0nt2jwBgyiyhALZ1XUUB/WSkKfBcQRjE3RC0=
+			Ko5xx2BsOIvKVMc/RqQIAxkTKVMJndovsXsPI8C+mng=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6Qsqu73PX+hAn0sRBm9RGY+sKDc=
+			/2yjzsJHtOCQBo0MtCkGSxf9XG4=
 			</data>
 			<key>hash2</key>
 			<data>
-			sXJExYI2ZsOUdMBaQx+3/1ynl64RAIO7rwoJKXF+mF4=
+			q6bQNTWplQwBYntUAs2mf04O5/MlxQnorqS3vsrAujI=
 			</data>
 		</dict>
 		<key>Modules/KochavaNetworking.swiftmodule/arm64_32-apple-watchos.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			pJOb38Qol/4JH1korNpRNBqZksI=
+			GhpWMzXJZmxSjUWSLnND2eHA5lc=
 			</data>
 			<key>hash2</key>
 			<data>
-			GkwKKrJ0nt2jwBgyiyhALZ1XUUB/WSkKfBcQRjE3RC0=
+			Ko5xx2BsOIvKVMc/RqQIAxkTKVMJndovsXsPI8C+mng=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

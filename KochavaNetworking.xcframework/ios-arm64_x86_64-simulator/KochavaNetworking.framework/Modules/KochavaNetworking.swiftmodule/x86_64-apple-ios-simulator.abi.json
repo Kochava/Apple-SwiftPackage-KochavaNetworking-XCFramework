@@ -42755,6 +42755,43 @@
                 "funcSelfKind": "NonMutating"
               },
               {
+                "kind": "Function",
+                "name": "datapointKeyRedactedBoolDictionary_containsString",
+                "printedName": "datapointKeyRedactedBoolDictionary_containsString(_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:17KochavaNetworking0B0C7PrivacyC49datapointKeyRedactedBoolDictionary_containsStringySbSSSgF",
+                "mangledName": "$s17KochavaNetworking0B0C7PrivacyC49datapointKeyRedactedBoolDictionary_containsStringySbSSSgF",
+                "moduleName": "KochavaNetworking",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
                 "kind": "Constructor",
                 "name": "init",
                 "printedName": "init()",
@@ -64699,6 +64736,58 @@
             "declAttributes": [
               "Final",
               "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "value",
+            "printedName": "value(context:waitBool:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KochavaNetworking.Value?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Value",
+                    "printedName": "KochavaNetworking.Value",
+                    "usr": "s:17KochavaNetworking5ValueC"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KochavaNetworking.Context?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Context",
+                    "printedName": "KochavaNetworking.Context",
+                    "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17KochavaNetworking7AdapterC5value7context8waitBoolAA5ValueCSgAA7ContextCSg_SbtYaF",
+            "mangledName": "$s17KochavaNetworking7AdapterC5value7context8waitBoolAA5ValueCSgAA7ContextCSg_SbtYaF",
+            "moduleName": "KochavaNetworking",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
               "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
@@ -99379,28 +99468,42 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Config.swift",
       "kind": "BooleanLiteral",
-      "offset": 55784,
+      "offset": 56413,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Config.swift",
       "kind": "BooleanLiteral",
-      "offset": 56728,
+      "offset": 57357,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Config.swift",
       "kind": "BooleanLiteral",
-      "offset": 56968,
+      "offset": 57597,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Config.swift",
+      "kind": "FloatLiteral",
+      "offset": 58406,
+      "length": 4,
+      "value": "0.25"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Config.swift",
+      "kind": "FloatLiteral",
+      "offset": 58528,
+      "length": 8,
+      "value": "604800.0"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Config.swift",
       "kind": "BooleanLiteral",
-      "offset": 58555,
+      "offset": 59735,
       "length": 5,
       "value": "false"
     },
@@ -99812,57 +99915,8 @@
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
-      "kind": "Dictionary",
-      "offset": 8222,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
-      "kind": "StringLiteral",
-      "offset": 8249,
-      "length": 7,
-      "value": "\"level\""
-    },
-    {
-      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
-      "kind": "StringLiteral",
-      "offset": 8363,
-      "length": 6,
-      "value": "\"note\""
-    },
-    {
-      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
-      "kind": "StringLiteral",
-      "offset": 8373,
-      "length": 92,
-      "value": "\"Please be advised that the log level is set higher than is recommended for a released app.\""
-    },
-    {
-      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
-      "kind": "StringLiteral",
-      "offset": 8684,
-      "length": 17,
-      "value": "\"level - did set\""
-    },
-    {
-      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
-      "kind": "StringLiteral",
-      "offset": 8817,
-      "length": 43,
-      "value": "\"Set Log Level \""
-    },
-    {
-      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
-      "kind": "StringLiteral",
-      "offset": 8859,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Log.swift",
       "kind": "BooleanLiteral",
-      "offset": 12953,
+      "offset": 12967,
       "length": 5,
       "value": "false"
     },
@@ -102473,77 +102527,77 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "StringLiteral",
-      "offset": 5939,
+      "offset": 5974,
       "length": 37,
       "value": "\"KochavaNetworking.ProductController\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16799,
+      "offset": 16834,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16841,
+      "offset": 16876,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16879,
+      "offset": 16914,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16916,
+      "offset": 16951,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16961,
+      "offset": 16996,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "StringLiteral",
-      "offset": 22399,
+      "offset": 22434,
       "length": 34,
       "value": "\"ProductController.typeCollection\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "BooleanLiteral",
-      "offset": 22758,
+      "offset": 22793,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "Array",
-      "offset": 25689,
+      "offset": 25724,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "StringLiteral",
-      "offset": 26084,
+      "offset": 26119,
       "length": 39,
       "value": "\"ProductController.productArrayAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/ProductController.swift",
       "kind": "StringLiteral",
-      "offset": 26155,
+      "offset": 26190,
       "length": 10,
       "value": "\"products\""
     },
@@ -102788,210 +102842,210 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 35560,
+      "offset": 35562,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 46769,
+      "offset": 46771,
       "length": 46,
       "value": "\"; instanceIdentifier = \""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 46814,
+      "offset": 46816,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47040,
+      "offset": 47042,
       "length": 45,
       "value": "\"; storageIdentifier = \""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47084,
+      "offset": 47086,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47100,
+      "offset": 47102,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47137,
+      "offset": 47139,
       "length": 121,
       "value": "\"<\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47151,
+      "offset": 47153,
       "length": 1,
       "value": "\": \""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47195,
+      "offset": 47197,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47226,
+      "offset": 47228,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47256,
+      "offset": 47258,
       "length": 1,
       "value": "\">\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47459,
+      "offset": 47461,
       "length": 12,
       "value": "\"networking\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 47617,
+      "offset": 47619,
       "length": 30,
       "value": "\"KochavaNetworking.Networking\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 48147,
+      "offset": 48149,
       "length": 33,
       "value": "\"Networking.executionTokenString\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 60296,
+      "offset": 60298,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 60642,
+      "offset": 60644,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 60676,
+      "offset": 60678,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 68172,
+      "offset": 68174,
       "length": 20,
       "value": "\"Networking.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 68223,
+      "offset": 68225,
       "length": 12,
       "value": "\"networking\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 68403,
+      "offset": 68405,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "FloatLiteral",
-      "offset": 68448,
+      "offset": 68450,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 68506,
+      "offset": 68508,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 71687,
+      "offset": 71689,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 75195,
+      "offset": 75197,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 76574,
+      "offset": 76576,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 76843,
+      "offset": 76845,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "Array",
-      "offset": 77144,
+      "offset": 77146,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 79511,
+      "offset": 79513,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "BooleanLiteral",
-      "offset": 82749,
+      "offset": 82751,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.swift",
       "kind": "StringLiteral",
-      "offset": 83009,
+      "offset": 83011,
       "length": 24,
       "value": "\"Networking.willDealloc\""
     },
@@ -104139,105 +104193,105 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "StringLiteral",
-      "offset": 12342,
+      "offset": 12561,
       "length": 46,
       "value": "\"KochavaNetworking.Privacy.IntelligentConsent\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "Array",
-      "offset": 12433,
+      "offset": 12652,
       "length": 256,
       "value": "[\"KochavaNetworking.Consent\", \"KVAConsent\"]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "StringLiteral",
-      "offset": 19760,
+      "offset": 19979,
       "length": 47,
       "value": "\"Networking.Privacy.IntelligentConsent.adapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "StringLiteral",
-      "offset": 20871,
+      "offset": 21090,
       "length": 54,
       "value": "\"Networking.Privacy.IntelligentConsent.setGrantedTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "StringLiteral",
-      "offset": 20956,
+      "offset": 21175,
       "length": 38,
       "value": "\"wrapper_setIntelligentConsentGranted\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "BooleanLiteral",
-      "offset": 21028,
+      "offset": 21247,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "StringLiteral",
-      "offset": 21367,
+      "offset": 21586,
       "length": 11,
       "value": "\"parameter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "BooleanLiteral",
-      "offset": 21470,
+      "offset": 21689,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "StringLiteral",
-      "offset": 21579,
+      "offset": 21798,
       "length": 9,
       "value": "\"granted\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "StringLiteral",
-      "offset": 21625,
+      "offset": 21844,
       "length": 9,
       "value": "\"granted\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "BooleanLiteral",
-      "offset": 21726,
+      "offset": 21945,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "BooleanLiteral",
-      "offset": 25660,
+      "offset": 25879,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "BooleanLiteral",
-      "offset": 27773,
+      "offset": 27992,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "BooleanLiteral",
-      "offset": 29744,
+      "offset": 29963,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.IntelligentConsent.swift",
       "kind": "BooleanLiteral",
-      "offset": 30621,
+      "offset": 30840,
       "length": 5,
       "value": "false"
     },
@@ -105084,315 +105138,315 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 62826,
+      "offset": 65039,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 62858,
+      "offset": 65071,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 82342,
+      "offset": 84555,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 102296,
+      "offset": 104509,
       "length": 50,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 102318,
+      "offset": 104531,
       "length": 1,
       "value": "\".asynchronousCollectionTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 102378,
+      "offset": 104591,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 104370,
+      "offset": 106583,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 104519,
+      "offset": 106732,
       "length": 38,
       "value": "\"72003b57-afc0-44fa-93e8-1c9cd4e71502\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 104668,
+      "offset": 106881,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "FloatLiteral",
-      "offset": 105455,
+      "offset": 107668,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 105597,
+      "offset": 107810,
       "length": 38,
       "value": "\"97b55c83-94b8-4acd-9b81-4a17cf39c7f1\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 105789,
+      "offset": 108002,
       "length": 86,
       "value": "\"Asynchronous collection process - Did complete after substantial elapsedTimeInterval\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 105967,
+      "offset": 108180,
       "length": 21,
       "value": "\"elapsedTimeInterval\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 106161,
+      "offset": 108374,
       "length": 38,
       "value": "\"26ab73dc-8e6c-4bba-873e-b0dafba0d4ea\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 106708,
+      "offset": 108921,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 107168,
+      "offset": 109381,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 107565,
+      "offset": 109778,
       "length": 9,
       "value": "\"KVAAA-U\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 108295,
+      "offset": 110508,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 108906,
+      "offset": 111119,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 110934,
+      "offset": 113147,
       "length": 16,
       "value": "\"backgroundBool\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 110952,
+      "offset": 113165,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 110978,
+      "offset": 113191,
       "length": 41,
       "value": "\"closure_microtitle_collectSynchronously\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 111305,
+      "offset": 113518,
       "length": 18,
       "value": "\"(Select an item)\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 111406,
+      "offset": 113619,
       "length": 10,
       "value": "\"(Change)\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 111512,
+      "offset": 113725,
       "length": 61,
       "value": "\"closure_bodyHeadingViewableCollection_collectAsynchronously\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 111975,
+      "offset": 114188,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 112836,
+      "offset": 115049,
       "length": 28,
       "value": "\"KochavaNetworking.Topic.UI\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 112884,
+      "offset": 115097,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 156145,
+      "offset": 158358,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 163554,
+      "offset": 165767,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 173858,
+      "offset": 176071,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 173989,
+      "offset": 176202,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 175425,
+      "offset": 177638,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 179943,
+      "offset": 182156,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 180181,
+      "offset": 182394,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 186782,
+      "offset": 188995,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 186946,
+      "offset": 189159,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 187862,
+      "offset": 190075,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 188394,
+      "offset": 190607,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "StringLiteral",
-      "offset": 188598,
+      "offset": 190811,
       "length": 34,
       "value": "\".persistentStorageWriteWaitTimer\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 188867,
+      "offset": 191080,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 206365,
+      "offset": 208578,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 206417,
+      "offset": 208630,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 206433,
+      "offset": 208646,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Adapter.swift",
       "kind": "FloatLiteral",
-      "offset": 211699,
+      "offset": 213912,
       "length": 3,
       "value": "0.0"
     },
@@ -105429,7 +105483,7 @@
       "kind": "StringLiteral",
       "offset": 1236,
       "length": 8,
-      "value": "\"11.0.0\""
+      "value": "\"11.1.0\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Product.swift",
@@ -107912,7 +107966,7 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaNetworking\/Sources\/KochavaNetworking\/Networking.Privacy.swift",
       "kind": "BooleanLiteral",
-      "offset": 59149,
+      "offset": 59944,
       "length": 5,
       "value": "false"
     }

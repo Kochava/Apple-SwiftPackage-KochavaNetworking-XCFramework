@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>BuildMachineOSBuild</key>
-	<string>25F84</string>
+	<string>25G342</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleExecutable</key>
@@ -17,7 +17,7 @@
 	<key>CFBundlePackageType</key>
 	<string>FMWK</string>
 	<key>CFBundleShortVersionString</key>
-	<string>11.0.0</string>
+	<string>11.1.0</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>AppleTVSimulator</string>
@@ -41,7 +41,7 @@
 	<key>DTXcodeBuild</key>
 	<string>17B100</string>
 	<key>KVABuildDateString</key>
-	<string>2026-08-26T14:09:47-0700</string>
+	<string>2026-12-08T09:32:51-0800</string>
 	<key>MinimumOSVersion</key>
 	<string>16.4</string>
 	<key>UIDeviceFamily</key>
